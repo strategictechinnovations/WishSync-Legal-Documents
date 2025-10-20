@@ -1,0 +1,59 @@
+# WishSync Privacy Policy
+
+**Last Updated: [Date]**
+
+## Our Commitment to Privacy
+
+WishSync is built on a foundation of privacy-first design. We believe your personal data belongs to you, and we've architected our application to ensure your information never leaves your device unless you explicitly choose to share it.
+
+## Data Processing Architecture
+
+### On-Device Processing
+All analysis of your wishlists, budgets, and gift suggestions occurs entirely on your device. Our AI models run locally, meaning:
+- Your wishlist data is never transmitted to our servers
+- Budget analytics are calculated on your device
+- Gift recommendations are generated using on-device AI
+- No personal data is collected for AI training
+
+### Zero-Knowledge Backend
+Our servers act as "dumb storage" for shared wishlists:
+- We only store encrypted data that we cannot read
+- We do not have access to decryption keys
+- We cannot see the contents of your shared lists
+
+### End-to-End Encryption (E2EE)
+When you share a wishlist:
+- Data is encrypted on your device before transmission
+- Only users you've shared with can decrypt it
+- We use industry-standard ChaCha20-Poly1305 encryption
+
+## Data We Collect
+
+### Account Information
+- Email address (for authentication)
+- Account creation date
+
+### Encrypted Sync Data
+- Encrypted wishlist blobs (we cannot read these)
+- Sync timestamps
+
+### We Do NOT Collect
+- ❌ Wishlist contents
+- ❌ Budget information
+- ❌ Purchase history
+- ❌ AI query data
+- ❌ Usage analytics
+- ❌ Device identifiers
+- ❌ Location data
+
+## Your Rights
+
+Under GDPR, CCPA, PIPEDA, and PIPA, you have the right to:
+- Access your data
+- Delete your account and all associated data
+- Export your data
+- Opt-out of any data collection
+
+## Contact
+
+For privacy concerns: privacy@wishsync.com
